@@ -80,6 +80,8 @@ final class InterfaceTypeExtractor implements PropertyTypeExtractorInterface
 
     /**
      * @param array<array-key, mixed> $context
+     *
+     * @return Type<mixed>|null
      */
     public function getType(string $class, string $property, array $context = []): ?Type
     {
